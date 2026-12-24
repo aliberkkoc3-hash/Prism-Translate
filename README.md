@@ -3,10 +3,10 @@
   <p><b>Saf Kotlin ve Jetpack Compose ile Geliştirilmiş, Sıfır Kayıt (Zero-Log) ve Sezonluk Dinamik Temalı Çeviri Uygulaması</b></p>
 
   <p>
-    <img src="https://shields.io" alt="Platform" />
-    <img src="https://shields.io" alt="Kotlin" />
-    <img src="https://shields.io" alt="Compose" />
-    <img src="https://shields.io" alt="Prism Crew" />
+    <img src="https://shields.io/badge/Platform-Android%20(API%2024%2B)-00E5FF?style=for-the-badge&logo=android&logoColor=black" alt="Platform" />
+    <img src="https://shields.io/badge/Language-Kotlin%202.0-7C4DFF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+    <img src="https://shields.io/badge/UI-Jetpack%20Compose-FF2A85?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Compose" />
+    <img src="https://shields.io/badge/Team-Prism%20Crew-10B981?style=for-the-badge" alt="Prism Crew" />
   </p>
 </div>
 

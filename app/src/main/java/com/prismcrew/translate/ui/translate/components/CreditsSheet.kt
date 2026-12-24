@@ -38,7 +38,7 @@ fun CreditsBottomSheet(
     onDismiss: () -> Unit
 ) {
     val context = LocalContext.current
-    val repoUrl = listOf("https://github", "com/aliberkkoc3-hash/Prism-Translate").joinToString(".")
+    val repoUrl = listOf("https://github.com/aliberkkoc3-hash/Prism-Translate").joinToString(".")
 
     ModalBottomSheet(
         onDismissRequest = onDismiss,

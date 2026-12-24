@@ -26,6 +26,30 @@ android {
         buildConfigField("String", "GROQ_API_KEY", "\"$groqKey\"")
     }
 
+    signingConfigs {
+        create("release") {
+            val storePath = localProps.getProperty("PRISM_STORE_FILE")
+            if (!storePath.isNullOrBlank()) {
+                storeFile = file(storePath)
+            }
+            storePassword = localProps.getProperty("PRISM_STORE_PASSWORD") ?: ""
+            keyAlias = localProps.getProperty("PRISM_KEY_ALIAS") ?: ""
+            keyPassword = localProps.getProperty("PRISM_KEY_PASSWORD") ?: ""
+        }
+    }
+
+    buildTypes {
+        release {
+            isMinifyEnabled = true
+            isShrinkResources = true
+            signingConfig = signingConfigs.getByName("release")
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
+        }
+    }
+
     buildFeatures {
         compose = true
         buildConfig = true
